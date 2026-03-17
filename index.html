@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+  <meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+<title> Page_Accueil </title>
+</head>
+<body style="background: linear-gradient(639deg, #f2ff55, #ac76ff);">
+     <style>
+ figure{
+border:3px solid #ccc;
+padding:5px;
+width:300px;
+border-radius:15px;
+background:white;
+margin:auto;   /* centre le cadre */
+}
+ .header-image{
+background-image:url("maison3.jpg");
+background-size:cover;
+background-position:center;
+padding:60px 0;
+text-align:center;
+color:white;
+}
+ 
+ .maison{
+width:300px;
+text-align:center;
+margin:auto;
+}
+ .pros{
+margin-top:40px;
+}
+ .developer-info{
+text-align:center;
+}
+
+.click-indicator{
+display:block;
+font-size:15px;
+color:maroon;
+margin-top:0.5px;
+}
+ 
+ 
+        @media screen and (orientation: landscape){
+
+.photo-grid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;  
+align-items:center;       
+gap:30px;
+margin:auto;
+}
+
+figure{
+margin:auto;
+}
+
+.maison{
+width:260px;
+}
+
+h2{
+    text-align:center ;
+}
+
+.pros{
+text-align:left;
+margin-left:40px;
+}
+.developer-info{
+text-align:center;
+}
+
+.click-indicator{
+display:block;
+margin:auto;
+}
+
+}
+.hero{
+padding:40px 20px;
+}
+} 
+         
+         
+     </style>
+     <header>
+<div class="top-bar" style="background-color:#fff222;
+ padding:5px;
+ text-align:center; 
+ border-bottom:1px solid #ccc;">
+<h4 class="developer-info"> <a href ="développe.html" style ="color:black;"><b>Membres</b></a>
+<span class="click-indicator">▼</span>
+<nav class="header-image">
+<h1>Maison à Louer</h1>
+<ul>
+    <li style="display: inline;
+ margin: 0 15px;">
+<b><a
+href="index.html" style="font-weight: bold; color:red;">Accueil</a></b>
+</li>
+<li style="display: inline;
+margin: 0 15px;">
+<b><a
+href="details.html">Détails &
+Prix</a></b>
+</li>
+<li style="display: inline;
+margin: 0 15px;">
+<b><a
+href="Contact.html">Contact</a></b>
+</span>
+</div>
+</li>
+</ul>
+</nav>
+</header>
+<main>
+<section class="hero" style="text-align:center;
+ padding:70px 30px;
+  background: linear-gradient(756deg, blue, orange, white, red);">
+<h2> Ici on peut à louer autres choses que maison à louer !</h2>
+<p>Découvrez notre
+sélection des mobilités à louer
+disponibles immédiatement à la
+bonne prix dans votre région.</p>
+<a href="Detail.html"
+style="display: inline-block;
+margin-top: 5px; 
+padding: 10px 40px; 
+background-color:#28a745; 
+color: white;
+text-decoration: none;
+ border-radius:100px;">Voir les offres actuelles</a>
+</section>
+<section class="photo-gallery" style="padding: 10px 10px;">
+<h3 style="text-align:center; 
+margin-bottom:40px;"><b>Voir la belle chose de     
+l'appartement </b></h3>
+<div class="maison"
+style="display: flex;
+ flex-wrap:wrap; 
+ justify-content: center; 
+ gap:30px;">
+<h2 style="text-align:center; color:rgba(0, 0, 255, 0.5);">Maison confortable</h2>
+<figure style="
+border:3px solid #ccc;
+padding:5px;
+width:300px;
+text-align:center;
+border-radius:15px;
+background:white;">
+<img
+src="dell.png"
+alt="Centre-ville"
+style="width:100%;
+height:270px;
+object-fit:cover;
+border-radius:10px;">
+<figcaption style= "margin-top: 30px; 
+font-style: italic;"><b>Proche du centre-ville</b></figcaption>
+</figure>
+<h2 style="text-align:center; color:rgba(0, 0, 255, 0.5);">Maison de luxe</h2>
+<figure style="
+border:3px solid #ccc;
+padding:5px;
+width:300px;
+text-align:center;
+border-radius:15px;
+background:white;">
+<img
+src="B.jpg"
+alt="salon"
+style="width:100%;
+height:230px;
+object-fit:cover;
+border-radius:10px;">
+<figcaption style="margin-top: 30px; font-style:italic;"><b>Salon lumineuse</b></figcaption>
+</figure>
+<h2 style="text-align:center; color:rgba(0, 0, 255, 0.4);">Maison contemporaine à deux étages</h2>
+<figure style="
+border:3px solid #ccc;
+padding:5px;
+width:300px;
+text-align:center;
+border-radius:15px;
+background:white;">
+<img
+src="C.jpg"
+alt="calme"
+style="width:100%;
+height:270px;
+object-fit:cover;
+border-radius:10px;">
+<figcaption style="margin-top: 30px; 
+font-style: italic;"><b>Quartier calme</b></figcaption>
+</figure>
+</div>
+</section>
+<h2 class="pros" style="color:rgba(0, 0, 255, 0.4);">À propos de nos maisons</h2>
+<section class="features"
+style="padding: 50px 20px;
+background:linear-gradient(999deg, #88f8ff,  #dd96dd, white) ;
+ text-align: center;">
+<h3 style="font-style:italic;">Cette Maison est la Meilleur des toutes</h3>
+<ul style="list-style:none; padding:0; max-width:600px; margin:auto; text-align:left;justify-content: center;
+ gap: 30px;">
+<li>✓ Maisons modernes et confortables</li>
+<li>✓ Situées dans des quartiers calmes et sécurisés</li>
+<li>✓ Proches du centre-ville et des commerces</li>
+<li>✓ Espaces lumineux avec grands salons<li>
+<li>✓ Environnement agréable avec jardin</li>
+<li>✓ Idéal pour les familles ou les vacances</li> 
+<li>✓ Les animaux acceptés</li>
+</ul>
+</section>    
+</main>
+<footer style="background-color: #598;
+ color: black; 
+ text-align: center; 
+ padding: 20px 0;
+margin-top: 30px;">
+<p>Contactez-nous au: 038 39 324 15</p>
+<p>&copy; 2026 Maison à
+Louer. Tous droits disponibles.</p>
+</footer>
+</body>
+</html>

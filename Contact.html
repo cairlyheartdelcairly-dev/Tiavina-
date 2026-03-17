@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,
+initial-scale=1.0">
+<title> Page_Contact </title>
+</head>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(281deg, #81b9ff, #b29bfe);
+    color: #2d3436;
+    line-height: 1.6;
+    padding: 20px;
+overflow-x: hidden;
+}
+
+header {
+    background: linear-gradient(135deg, #0984e3, #6c5ce7);
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+html, body{
+max-width:100%;
+overflow-x:hidden;
+}
+
+nav a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #ffeaa7;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    transform: scale(1.05);
+}
+
+main {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+form div {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #dfe6e9;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #1c8re4;
+    outline: none;
+    box-shadow: 0 0 8px rgba(108,92,231,0.4);
+}
+
+button {
+    background: linear-gradient(135deg, #00b894, #00cec9);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+#coordonnees {
+    margin-top: 25px;
+}
+
+#coordonnees a {
+    color: #0984e3;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#coordonnees a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    margin-top: 30px;
+    background: linear-gradient(135deg, #2d3436, #000000);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 -5px 15px rgba(0,0,0,0.2);
+}
+.zoom{
+animation: zoomTitre 2s ease-in-out infinite alternate;
+}
+@keyframes zoomTitre{
+from{
+transform: scale(1);
+}
+
+to{
+transform: scale(1.2);
+}
+}
+</style>
+
+
+
+<body>
+<header>  
+<h1 class="zoom">Contactez-nous ici</h1>
+<p>Avez-vous des questions
+sur la disponibilité ou les tarifs ?
+</p>
+<nav>
+<a href="index.html">⬅️
+Retour à l'Accueil</a>
+</nav>
+<hr>
+</header>
+<main>
+<section id="formulaire-contact">
+<h2>Envoyez-nous un
+message</h2>
+<form action="/traitement-contact"
+method="POST">
+<div>
+<label
+for="nom"'>Nom :</label>
+<input type="text"
+id="nom" name="nom" required>
+</div>
+<div>
+<label
+for="prenom">Prénom :</label>
+<input type="text"
+id="prenom" name="prenom" required>
+</div>
+<div>
+<label
+for="email">Adresse E-mail :</label>
+<input type="email"
+id="email" name="email"
+required>
+</div>
+<div>
+<label
+for="message">Votre
+Message :</label>
+<textarea
+id="message" name="message"
+rows="3" required></textarea>
+</div>
+<div>
+<button
+type="submit">Envoyer la
+demande</button>
+</div>
+</form>
+</section>
+<section id="coordonnees">
+<h2>Autres façons de
+nous joindre</h2>
+<p>
+<strong>Téléphone :</strong> <a href="tel:+261383932415">038 39 324 15</a>
+</p>
+<p>
+<strong>E-mail
+direct :</strong> <a href="mailto:contact@votremaison.com">
+contact@votrelouer.com</a>
+</p>
+</section>
+</main>
+<footer>
+<p>&copy; 2026 Maison & Mobilités. Tous droits disponibles.</p>
+</footer>
+</body>
+</html>

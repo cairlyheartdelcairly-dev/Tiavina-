@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Page_Détails </title>
+</head>
+<body style="background: linear-gradient(450deg, #d1d99d, #af97ba);">
+<header>
+<div class="top-bar" style="background-color:#fff222; padding:5px; text-align:center;
+border-bottom:1px solid #ccc;">
+<h4 class="developer-info">
+<a href="développe.html" style="color:black;">
+<b>Membres</b>
+</a>
+<span class="click-indicator">▼</span>
+<nav class="header-image">
+<h1>Détails & Prix</h1>
+<ul>
+<li style="display:inline; margin:0 15px;">
+<a href="index.html">Accueil</a>
+</li>
+<li style="display:inline; margin:0 15px;">
+<a href="details.html" style="font-weight:bold; color:red;">
+Détails & Prix
+</a>
+</li>
+<li style="display:inline; margin:0 15px;">
+<a href="Contact.html">Contact</a>
+</li>
+</ul>
+</nav>
+</div>
+</span>
+</header>
+<main style="padding:40px;">
+<section style="background-color:white; padding:25px; margin-bottom:30px; border-radius:15px;">
+<h2 style="text-align:center;">Maison confortable</h2>
+<a href="dell.png">
+<img src="dell.png" class="petite">
+</a>
+<div id= "dell.png" class="modal">
+<a href= "dell.png">
+<img src="dell.png" class="grande" alt="confortable">  
+</a>
+</div>
+<style>
+.petite{
+Width: 280px;
+cursor:pointer;
+border-radius:50px;
+margin:auto;
+}
+ul{
+max-width:350px;
+margin:auto;
+text-align:left;
+}
+.video-thumb{
+position:relative;
+display:inline-block;
+}
+
+.play-btn{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+font-size:20px;
+color:white;
+background:rgba(0,0,0,0.5);
+border-radius:50%;
+padding:5px 10px;
+pointer-events:none;
+}
+.header-image{
+background-image:url("maison3.jpg");
+background-size:cover;
+background-position:center;
+padding:60px 0;
+text-align:center;
+color:white;
+}
+
+.modal{
+position: fixed;
+top:0;
+left: 0;
+width: 100%;
+height :100%;
+background : rgba(0,0,0,0.8);
+display : none;
+}
+.modal:target{
+display : block;
+}
+.grande{
+display:block;
+margin:auto;
+margin-top: 100px;
+width: 60%;
+}
+.bon{
+max-width:200px;
+margin:auto;
+text-align:left;
+margin-top:20px;
+}
+
+ .developer-info{
+text-align:center;
+}
+
+.click-indicator{
+display:block;
+font-size:15px;
+color:maroon;
+margin-top:0.5px;
+margin:auto;
+}
+.close{
+position:absolute;
+top:20px;
+right:40px;
+font-size:25px;
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+.petite-video{
+width:330px;
+height:197px;
+cursor:pointer;
+border-radius:30%;
+}
+.modal-video{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:black;
+display:none;
+justify-content:center;
+align-items:center;
+}
+
+.video-container{
+display:flex;
+justify-content:center;
+align-items:center;
+margin:auto;
+width:100%;
+}
+
+.modal-video:target ~ .video-container{
+display:none;
+}
+
+.modal-video video{
+width:90%;
+max-height:80%;
+object-fit:contain;
+}
+.modal-video:target{
+display:flex;
+}
+.grande-video{
+max-width:90%;
+max-height:80%;
+display:block;
+margin:auto;
+}
+@media screen and (orientation: landscape){
+
+.petite{
+margin:auto;
+display:block;
+}
+
+ul{
+margin:auto;
+max-width:350px;
+
+}
+ .close{
+position:absolute;
+top:20px;
+right:40px;
+font-size:25px;
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+ .developer-info{
+text-align:center;
+}
+
+.click-indicator{
+display:block;
+font-size:15px;
+color:maroon;
+margin-top:0.5px;
+}
+
+.petite-video{
+display:block;
+margin:auto;
+}
+
+.bon{
+max-width:200px;
+margin:auto;
+margin-top:20px;
+}
+.video-container{
+display:flex;
+justify-content:center;
+align-items:center;
+width:100%;
+}
+
+
+}
+
+</style>
+<ul class="bon">
+<li>2 chambres spacieuses</li>
+<li> Cuisine équipée</li>
+<li>Quartier calme</li>
+<li>Grande terrasse</li>
+</ul>
+<p style="font-weight:bold; font-size:20px;text-align:center;">100000 AR/Mois</p>    
+</section>
+<section style="background-color:white; padding:25px; margin-bottom:30px; border-radius:15px;">
+<h2 style="text-align:center;">Maison de luxe</h2>
+<a href="B.jpg">
+<img src="B.jpg" class="petite">
+</a>
+<div id= "B.jpg" class="modal">
+<a href= "B.jpg">
+<img src="B.jpg" class="grande" alt="velos">  
+</a>
+</div>
+<ul class="bon">
+<li>3 chambres spacieuses</li>
+<li>Salon moderne</li>
+<li>Cuisine équipée</li>
+<li>Piscine privée</li>
+</ul>
+<p style="font-weight:bold; font-size:20px;text-align:center;">40000 AR /Semaine</p>
+</section>
+<section style="background-color:white; padding:25px; border-radius:15px;margin-bottom:30px;">
+<h2 style="text-align:center;">Maison contemporaine à deux étages</h2>
+<a href="C.jpg">
+<img src="C.jpg" class="petite">
+</a>
+<div id= "C.jpg" class="modal">
+<a href= "C.jpg">
+<img src="C.jpg" class="grande" alt="voitures">  
+</a>
+</div>
+<ul class="bon">
+<li>4 chambres spacieuses</li>
+<li>Terrasse pour se détendre</li>
+<li> Parking disponible</li>
+<li>Grand jardin privé</li>
+</ul>
+<p style="font-weight:bold; font-size:20px;text-align:center;">50000 AR/Semaine</p>
+</section>
+<h2 style="text-align:center;">Voir tous le disponibles</h2>
+<div class="video-container">
+<a href="#video3" class="video-thumb">
+<video class="petite-video" poster="v3.jpg">
+<source src="v3.mp4" type="video/mp4">
+</video>
+<span class="play-btn">▶</span>
+</a>
+</div>
+
+<div id="video3" class="modal-video">
+<a href="#" class="close">X</a>
+<video id="video1player" class="grande-video" controls autoplay>
+<source src="v3.mp4" type="video/mp4">
+</video>
+</div>
+</main>
+<footer style="background-color:#598; color:black; text-align:center; 
+padding:20px 0; margin-top:30px;">
+<p>Contact : 038 39 324 15</p>
+<p>&copy; 2026 Location immobilière. Tous droits disponibles.</p>
+</footer>
+
+</script>
+</body>
+</html>
